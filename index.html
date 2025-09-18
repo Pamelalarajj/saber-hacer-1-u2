@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mi Página Personal</title>
+<link rel="stylesheet" href="style/style.css">
+
+<header>
+  <h1>Mi Página Personal</h1>
+</header>
+
+<section>
+  <h2>Sobre mí</h2>
+  <!-- Puedes poner tu imagen aquí -->
+  <img src="imagenes/foto1.jpg" alt="Mi foto">
+  <p>Hola, me llamo <strong>Pamela Lara Jeronimo</strong>. Soy estudiante de ingeniería y me gusta escuchar música, la programación y aprender cosas nuevas.</p>
+</section>
+
+<section>
+  <h2>Mis enlaces</h2>
+  <ul>
+    <li><a href="https://www.google.com" target="_blank">Google</a></li>
+    <li><a href="https://www.youtube.com" target="_blank">YouTube</a></li>
+    <li><a href="https://www.wikipedia.org" target="_blank">Wikipedia</a></li>
+  </ul>
+</section>
+
+<section>
+  <h2>Formulario de contacto</h2>
+  <form id="formulario">
+    <label for="nombre">Nombre:</label>
+    <input type="text" id="nombre" name="nombre" required>
+
+    <label for="correo">Correo electrónico:</label>
+    <input type="email" id="correo" name="correo" required>
+
+    <label for="celular">Número de celular:</label>
+    <input type="tel" id="celular" name="celular" pattern="[0-9]{10}" placeholder="Ej: 5512345678" required>
+
+    <button type="submit">Enviar</button>
+  </form>
+
+  <div class="mensaje" id="mensaje">
+    ✅ Enviado correctamente
+  </div>
+</section>
+
+<footer>
+  &copy; 2025 Pamela Lara Jeronimo
+</footer>
+
+<script>
+const formulario = document.getElementById('formulario');
+const mensaje = document.getElementById('mensaje');
+
+formulario.addEventListener('submit', function(event) {
+  event.preventDefault();
+  mensaje.style.display = 'block';
+  formulario.reset();
+});
+</script>
+
+<section>
+  <h2>Mis habilidades</h2>
+  <ul>
+    <li>Programación en JavaScript y Python</li>
+    <li>Diseño web (HTML, CSS, Bootstrap)</li>
+    <li>Resolución de problemas y lógica</li>
+    <li>Trabajo en equipo</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Cursos tomados</h2>
+  <table border="1">
+    <thead>
+      <tr>
+        <th>Curso</th>
+        <th>Institución</th>
+        <th>Año</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Desarrollo Web</td>
+        <td>Platzi</td>
+        <td>2024</td>
+      </tr>
+      <tr>
+        <td>Python para Principiantes</td>
+        <td>Coursera</td>
+        <td>2023</td>
+      </tr>
+      <tr>
+        <td>Introducción a la Ingeniería</td>
+        <td>Universidad XYZ</td>
+        <td>2022</td>
+      </tr>
+    </tbody>
+  </table>
+</section>
+
+
+</body>
+</html>
+
+
